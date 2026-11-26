@@ -46,7 +46,7 @@ export const TECH_CATEGORIES: TechCategory[] = [
     items: [
       { name: "MongoDB" },
       { name: "MySQL" },
-      { name: "PostgreSQL (pgvector)" },
+      { name: "PostgreSQL" },
       { name: "Redis" },
     ],
   },
